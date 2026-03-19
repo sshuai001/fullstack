@@ -1,0 +1,26 @@
+### 创建新笔记 - POST请求
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+  "id": "4",
+  "content": "This is a new note from REST Client",
+  "important": true
+}
+
+###
+
+### 创建另一个笔记
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+  "id": "5",
+  "content": "Learning Express.js",
+  "important": false
+}
+
+###
+
+### 获取所有笔记 - 用于验证POST是否成功
+GET http://localhost:3001/api/notes
